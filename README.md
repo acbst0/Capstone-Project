@@ -180,10 +180,10 @@ For good results, the input should look like the training data: RGB, about 30 m 
 
 ## Team
 
-| | GitHub |
-|---|---|
-| Ahmet | [@acbst0](https://github.com/acbst0) |
-| İlyas Güney | [@exhilarin](https://github.com/exhilarin) |
+| Name | Student ID | GitHub |
+|---|---|---|
+| Ahmet Cemil Bostanoğlu | 220911760 | [@acbst0](https://github.com/acbst0) |
+| İlyas Güney | 2309111030 | [@exhilarin](https://github.com/exhilarin) |
 
 Software Engineering, İstinye University. Capstone Project, 2026–2027.
 
